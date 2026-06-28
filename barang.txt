@@ -1,0 +1,5 @@
+Laptop;7500000.0;5
+Smartphone;3500000.0;10
+Kemeja Flanel;150000.0;25
+Earphone Wireless;300000.0;15
+Keripik Kentang;15000.0;50
